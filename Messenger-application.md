@@ -1,0 +1,1 @@
+The purpose of this application is to allow two interlocutors to communicate. As simple as that!
